@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Createx</title>
+
+    <link rel="stylesheet" href="src/output.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <header class=" px-40 max-[1410px]:px-20 max-[590px]:px-10">
+        <nav class="py-5 flex justify-between items-center max-[1250px]:flex-col max-[1250px]:gap-5">
+            <div class="flex gap-15 items-center max-[520px]:justify-center max-[790px]:flex-col max-[790px]:gap-5">
+                <img src="img/logo.svg" alt="">
+
+                <ul class="flex gap-10 max-[520px]:flex-col max-[520px]:text-center max-[520px]:gap-5">
+                    <li><a href="index.html"
+                            class="text-gray-800 font-bold lato text-[16px] hover:scale-[1.1] hover:text-[#FF3F3A] transition duration-300 ease-in-out">About
+                            Us</a></li>
+                    <li><a href="courses.html"
+                            class="font-bold lato text-[16px] hover:scale-[1.1] hover:text-[#FF3F3A]  transition duration-300 ease-in-out">Courses</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-[#FF3F3A] font-bold lato text-[16px] hover:scale-[1.1] hover:text-[#FF3F3A] transition duration-300 ease-in-out">Events</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-gray-800 font-bold lato text-[16px] hover:scale-[1.1] hover:text-[#FF3F3A] transition duration-300 ease-in-out">Blog</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-gray-800 font-bold lato text-[16px] hover:scale-[1.1] hover:text-[#FF3F3A] transition duration-300 ease-in-out">Contacts</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex gap-5 max-[465px]:flex-col max-[]:">
+                <button
+                    class=" cursor-pointer w-52.5 h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-gray-800 hover:scale-[1.05] transition duration-300 ease-in-out">Get
+                    consultation</button>
+                <button
+                    class=" cursor-pointer w-52.5 h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-gray-800 hover:scale-[1.05] transition duration-300 ease-in-out"><i
+                        class="fa-regular fa-user"></i> Log in / Register</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="mx-30 my-20 max-[1470px]:mx-10 max-[1315px]:mx-3">
+            <div>
+                <div class="text-center">
+                    <h4 class="text-gray-900 lato font-bold uppercase">Our events</h4>
+
+                    <h1 class="text-gray-900 lato font-black text-[46px] max-[520px]:text-3xl max-[520px]:mt-5">
+                        Lectures, workshops & master-classes</h1>
+                </div>
+
+                <div class="mt-10 flex justify-between items-center max-[1250px]:flex-col max-[1250px]:gap-5">
+                    <div class="flex items-center gap-3 max-[1250px]:flex-col">
+                        <h3 class="text-[#424551] font-bold lato">Event category</h3>
+
+                        <div class="relative">
+                            <input type="text" placeholder="all themes"
+                                class="w-40 h-11 border border-[#D7DADD1] rounded-sm pl-3">
+                            <i class="fa-solid fa-angle-down absolute right-3 top-4"></i>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3 max-[1250px]:flex-col">
+                        <h3 class="text-[#424551] font-bold lato">Sort by</h3>
+
+                        <div class="relative">
+                            <input type="text" placeholder="newest"
+                                class="w-40 h-11 border border-[#D7DADD1] rounded-sm pl-3">
+                            <i class="fa-solid fa-angle-down absolute right-3 top-4"></i>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-3 max-[1250px]:flex-col">
+                        <div class="flex items-center gap-3 max-[1250px]:flex-col">
+                            <h3 class="text-[#424551] font-bold lato">Event category</h3>
+
+                            <div>
+                                <input type="number" placeholder="9"
+                                    class="w-17.5 h-11 border border-[#D7DADD1] rounded-sm pl-3">
+                            </div>
+                        </div>
+                        <h5 class="text-[#787A80] lato">events per page</h5>
+                    </div>
+
+                    <div class="relative">
+                        <input type="text" placeholder="Search course..."
+                            class="w-78.75 max-[340px]:w-full h-11.25 pl-4 text-[#9A9CA5] border border-[#D7DADD] rounded-sm"><i
+                            class="fa-solid fa-magnifying-glass text-[#9A9CA5] absolute left-70 top-4  max-[1485px]:w-full max-[1485px]:right-4 max-[1145px]:hidden!"></i>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-list text-2xl "></i>
+                        <i class="fa-solid fa-border-all text-[#FF3F3A] text-2xl    "></i>
+                    </div>
+                </div>
+
+                <div
+                    class="my-20 grid grid-cols-3 place-items-center gap-5 max-[1050px]:grid-cols-1 max-[1050px]:text-center">
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">05</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Aug</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">24</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jul</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">16</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jul</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">10</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jul</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">27</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jun</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">15</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jun</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">02</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">Jul</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">29</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">May</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white flex flex-col gap-5 max-[1050px]:justify-center max-[1050px]:items-center border border-[#E5E8ED] rounded-sm w-full h-80.75 max-[1171px]:h-full p-9 max-[1045px]:flex-col max-[1045px]:h-full max-[1045px]:text-center max-[1045px]:gap-4">
+                        <div class="flex gap-5 flex-col">
+                            <div class="flex gap-2">
+                                <h3 class="text-[#FF3F3A] text-3xl font-bold lato">18</h3>
+                                <h2 class="text-[#FF3F3A] lato text-3xl font-bold">May</h2>
+                            </div>
+
+                            <p class="text-neutral-400 lato">11:00 – 14:00</p>
+                        </div>
+
+                        <div class="mt-1 flex flex-col gap-5">
+                            <div>
+                                <h4 class="text-gray-900 lato font-bold">Formation of the organizational structure <br>
+                                    of
+                                    the
+                                    company in the face of uncertainty.</h4>
+
+                                <p class="text-neutral-400 lato">Onine master-class</p>
+                            </div>
+
+                            <a href="#"><button
+                                    class=" cursor-pointer w-85 max-[1250px]:w-full h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-[#F75E05] hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">View
+                                    more</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-3 items-center justify-center text-2xl">
+                    <ul class="flex gap-3">
+                        <li><a href="#" class="text-[#FF3F3A] font-bold lato">1</a></li>
+                        <li><a href="#"
+                                class="hover:text-[#FF3F3A] font-bold lato text-[#424551] transition duration-300 ease-in-out">2</a>
+                        </li>
+                        <li><a href="#"
+                                class="hover:text-[#FF3F3A] font-bold lato text-[#424551] transition duration-300 ease-in-out">3</a>
+                        </li>
+                        <li><a href="#"
+                                class="hover:text-[#FF3F3A] font-bold lato text-[#424551] transition duration-300 ease-in-out">4</a>
+                        </li>
+                    </ul>
+
+                    <i
+                        class="fa-solid fa-arrow-right hover:text-[#FF3F3A] text-[#424551]  hover:scale-[1.05] transition duration-300 ease-in-out"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#f75e0547]">
+            <div class="py-30 flex flex-col justify-center items-center">
+                <h5 class="text-[#1E212C] lato font-bold uppercase">Don’t miss anything</h5>
+
+                <h1
+                    class="text-[#1E212C] my-5 lato font-black text-[46px] max-[675px]:text-4xl max-[435px]:text-2xl text-center">
+                    Subscribe to the Createx School <br> announcements</h1>
+
+                <div
+                    class="max-[675px]:flex-col max-[675px]:flex max-[675px]:justify-center max-[675px]:items-center max-[675px]:gap-4">
+                    <input type="email" placeholder="Your working email"
+                        class="w-105 h-13 bg-white border border-[#D7DADD] rounded-sm pl-4 max-[445px]:w-full">
+
+                    <button
+                        class=" cursor-pointer w-37.5 h-13 bg-[#FF3F3A] text-white rounded-sm font-bold lato hover:bg-transparent hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out hover:border-2 hover:border-[#FF3F3A]">Subscribe</button>
+                </div>
+            </div>
+
+            <div class="flex justify-between max-[800px]:hidden">
+                <img src="img/illustration-2.svg" alt="">
+                <img src="img/illustration-2.svg" alt="">
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#1E212C] px-20 max-[1375px]:px-10 max-[1230px]:px-5">
+        <div
+            class="py-20 flex justify-between max-[1170px]:flex-col max-[1170px]:justify-center max-[1170px]:items-center max-[1170px]:gap-5 max-[1170px]:text-center">
+            <div
+                class="max-[1170px]:justify-center max-[1170px]:items-center max-[1170px]:gap-5 max-[1170px]:flex max-[1170px]:flex-col">
+                <img src="img/logo-2.svg" alt="">
+
+                <p class="w-69.75 text-neutral-400 lato text-[12px] my-8 max-[1170px]:my-4">
+                    Createx Online School is a leader in online studying. We have lots of courses and programs from the
+                    main market experts. We provide relevant approaches to online learning, internships and employment
+                    in the largest companies in the country.
+                </p>
+
+                <div class="flex gap-4">
+                    <i
+                        class="fa-brands fa-facebook-f text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                    <i
+                        class="fa-brands fa-twitter text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                    <i
+                        class="fa-brands fa-youtube text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                    <i
+                        class="fa-brands fa-telegram text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                    <i
+                        class="fa-brands fa-instagram text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                    <i
+                        class="fa-brands fa-linkedin-in text-neutral-400 hover:text-white hover:scale-[1.05] transition duration-300 ease-in-out text-xl"></i>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <h2 class="text-white lato font-bold text-[16px]">SITE MAP</h2>
+
+                <ul class="flex flex-col gap-2">
+                    <li><a href="index.html"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">About
+                            Us</a></li>
+                    <li><a href="courses.html"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Courses</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Events</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Blog</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Contacts</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <h2 class="text-white lato font-bold text-[16px]">COURSES </h2>
+
+                <ul class="flex flex-col gap-2">
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Marketing</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Management</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">HR
+                            & Recruting</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Design</a>
+                    </li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out">Development</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex flex-col gap-3">
+                <h2 class="text-white lato font-bold text-[16px]">SITE MAP</h2>
+
+                <ul class="flex flex-col gap-2">
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out"><i
+                                class="fa-solid fa-mobile-screen-button"></i> (405) 555-0128</a></li>
+                    <li><a href="#"
+                            class="text-neutral-400 lato text-[16px] hover:text-white hover:scale-[1.06] transition duration-300 ease-in-out"><i
+                                class="fa-regular fa-envelope"></i> hello@createx.com</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white lato font-bold text-[16px]">SIGN UP TO OUR NEWSLETTER</h4>
+
+                <input type="email" placeholder="Email address"
+                    class="my-5 w-71.5 h-9 bg-white/10 rounded-sm border border-[#FFFFFF33] pl-3 text-white lato">
+
+                <p class="text-white lato text-sm">*Subscribe to our newsletter to receive communications and early <br>
+                    updates from Createx SEO Agency.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
